@@ -67,8 +67,8 @@
   .stuecke { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:clamp(26px, 3.6vw, 48px); }
   .stuecke h2 { font-size:clamp(22px, 2.3vw, 28px); font-weight:600; letter-spacing:-.015em; line-height:1.1; }
   .stuecke p { margin-top:10px; font-size:16px; line-height:1.5; color:var(--dim); max-width:30em; text-wrap:pretty; }
-  .stuecke a.rot { color:var(--rot); text-decoration:none; border-bottom:1px solid rgba(226,59,46,.45); }
-  .stuecke a.rot:hover { border-bottom-color:var(--rot); }
+  .stuecke a.rot, .beta a.rot { color:var(--rot); text-decoration:none; border-bottom:1px solid rgba(226,59,46,.45); }
+  .stuecke a.rot:hover, .beta a.rot:hover { border-bottom-color:var(--rot); }
   @media (max-width:820px) { .stuecke { grid-template-columns:1fr; } }
 
   /* 3 JEDER BILDSCHIRM: der Baum als Grund */
@@ -112,7 +112,6 @@
   .karte p { color:var(--dim); font-size:15px; line-height:1.5; flex:1; text-wrap:pretty; }
   .karte .knopf { margin-top:6px; }
   .beta .lead a.tf { color:var(--ink); text-decoration:none; border-bottom:1px solid rgba(236,231,224,.35); }
-  .beta .lead.fremd { color:var(--ink); }
   .karte.vorn { order:-1; border-color:#3a3a3d; }
   .klein { margin-top:22px; font-size:13px; color:var(--dim); line-height:1.6; }
 
@@ -580,7 +579,6 @@
   <div class="innen">
     <h2>Now go buy a camera strap for your phone and test my little app.</h2>
     <p class="lead">Lucia is in beta and free while it is.</p>
-    <p class="lead fremd" id="fremd" hidden>Lucia needs an iPhone 15 Pro or newer. Open this page there.</p>
     <div class="karten">
       <div class="karte" id="iphone">
         <div class="geraet mono">iPhone</div>
@@ -595,7 +593,7 @@
         <button type="button" class="knopf frueh">Notify me</button>
       </div>
     </div>
-    <p class="klein">iPhone 15 Pro or newer with iOS 18. Lucia RAW Studio for Mac and iPad is coming&nbsp;soon. <a href="/news/">What’s&nbsp;new&nbsp;→</a></p>
+    <p class="klein">iPhone 15 Pro or newer with iOS 18. Lucia RAW Studio for Mac and iPad is coming&nbsp;soon. <a class="rot" href="/news/">What’s&nbsp;new&nbsp;→</a></p>
   </div>
 </section>
 
@@ -681,11 +679,10 @@
     titel.textContent = name === "danke" ? "You\u2019re on the list" : "You are too early";
   }
   var L = window.LUCIA || { betaOnline: false, geraet: "andere" };
-  // Die Karte des Geraets, das zuschaut, steht vorn; fremde Geraete bekommen einen ehrlichen Satz.
+  // Die Karte des Geraets, das zuschaut, steht vorn.
   // VORERST NUR IPHONE (261115): Mac und iPad kommen noch, ihre Karte fuehrt zur Warteliste.
   var vorn = L.geraet === "iphone" ? "iphone" : "";
   if (vorn) { var kv = document.getElementById(vorn); if (kv) kv.classList.add("vorn"); }
-  else { var fr = document.getElementById("fremd"); if (fr) fr.hidden = false; }
   document.querySelectorAll(".frueh").forEach(function (b) {
     b.addEventListener("click", function () {
       // BETA ONLINE: direkt zu TestFlight (echter Klick, damit TestFlight aufgeht).
