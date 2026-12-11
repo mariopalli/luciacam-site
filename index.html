@@ -31,6 +31,7 @@
   body { background:var(--grund); color:var(--ink); font-family:-apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:inherit; }
   .mono { font-family:-apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+  .nw { white-space:nowrap; }
   .ziffern { font-family:ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-variant-numeric:tabular-nums; }
   section, footer { padding-left:max(20px, env(safe-area-inset-left,0px)); padding-right:max(20px, env(safe-area-inset-right,0px)); }
   .innen { position:relative; max-width:1080px; margin:0 auto; }
@@ -49,6 +50,11 @@
   .top .zeile .fest { display:block; }
   .top .zeile .typ { display:block; min-height:2.6em; color:var(--ink); max-width:21em; }
   .top .knopf { margin-top:clamp(14px, 1.6vw, 20px); }
+  /* START BETA 6: die Neuigkeit gleich unter dem Knopf */
+  .top .neu { margin-top:clamp(16px, 1.8vw, 22px); font-size:15px; line-height:1.45; color:var(--dim); }
+  .top .neu .mono { color:var(--rot); font-size:12px; margin-right:8px; }
+  .top .neu a { color:var(--ink); text-decoration:none; border-bottom:1px solid rgba(236,231,224,.35); }
+  .top .neu a:hover { border-bottom-color:var(--ink); }
   #tipp .rot { color:var(--rot); font-weight:600; }
   #tipp { border-right:2px solid var(--rot); padding-right:3px; animation:blink 1s steps(1) infinite; }
   @keyframes blink { 50% { border-right-color:transparent; } }
@@ -398,6 +404,7 @@
       <h1>A proper camera.</h1>
       <p class="zeile" aria-label="For when you forgot your camera."><span class="fest">For when you</span><span class="typ"><span id="tipp">forgot your camera.</span></span></p>
       <a class="knopf" href="#beta">Get the beta</a>
+      <p class="neu"><span class="mono">New</span> <a href="/mac/">Lucia RAW Studio <span class="nw">for Mac and iPad</span></a><span class="nw"> · <a href="/news/">What’s&nbsp;new</a> · <a href="/resources/">Guide</a></span></p>
     </div>
     <div class="bild"><img src="img/hero.webp" alt="Lucia viewfinder on iPhone" width="1400" height="1337" fetchpriority="high"></div>
   </div>
@@ -532,7 +539,7 @@
   <div class="verlauf"></div>
   <div class="innen">
     <div class="kopf">
-      <div class="bald mono">Coming soon</div>
+      <div class="bald mono">New</div>
       <h2><span class="nw">Lucia on</span> <span class="nw">the big screen.</span></h2>
       <p><span class="eh">Shoot on iPhone and edit, organize and export</span> <span class="eh">in a RAW&nbsp;Studio for&nbsp;Mac&nbsp;and&nbsp;iPad.</span></p>
     </div>
@@ -593,17 +600,17 @@
         <div class="geraet mono">Mac · iPad</div>
         <h3>Lucia RAW Studio</h3>
         <p>Your whole library on the big screen, and a home for your negatives. Pair once over Wi-Fi. After that, Mac and iPhone connect seamlessly via Lucia Link.</p>
-        <button type="button" class="knopf frueh">Notify me</button>
+        <a class="knopf" href="/mac/">Get the beta</a>
       </div>
     </div>
-    <p class="klein">iPhone 15 Pro or newer with iOS 18. Lucia RAW Studio for Mac and iPad is coming&nbsp;soon. <a class="rot" href="/news/">What’s&nbsp;new&nbsp;→</a></p>
+    <p class="klein"><span class="nw">iPhone 15 Pro or newer with iOS&nbsp;18.</span> <span class="nw">Lucia RAW Studio: Mac with Apple silicon</span> <span class="nw">and macOS&nbsp;15, or iPad with iPadOS&nbsp;18.</span> <a class="rot" href="/news/">What’s&nbsp;new&nbsp;→</a></p>
   </div>
 </section>
 
 <footer>
   <div class="innen">
     <a class="insta" href="https://www.instagram.com/luciacam.app/"><span class="mono">Follow us on Instagram</span><span>@luciacam.app</span></a>
-    <div>© 2026 Mario Hainzl · <a href="mailto:hello@luciacam.app">hello@luciacam.app</a> · <a href="/news/">What’s new</a> · <a href="/privacy/">Privacy</a> · <a href="/privacy/#imprint">Imprint</a></div>
+    <div>© 2026 Mario Hainzl · <a href="mailto:hello@luciacam.app">hello@luciacam.app</a> · <a href="/resources/">Guide</a> · <a href="/news/">What’s new</a> · <a href="/privacy/">Privacy</a> · <a href="/privacy/#imprint">Imprint</a></div>
   </div>
   <div class="innen recht">Lucia is not affiliated with or endorsed by FUJIFILM, Sony or Apple. FUJIFILM and its Film Simulation names are trademarks of FUJIFILM Corporation. All other trademarks belong to their owners.</div>
 </footer>
@@ -655,7 +662,7 @@
         <div class="reihe"><a class="haupt" href="https://testflight.apple.com/join/BrkD2jyF">Get Lucia</a></div>
       </div>
     </div>
-    <p class="klein">Already have TestFlight? Go straight to step 2.</p>
+    <p class="klein">Already have TestFlight? Go straight to step 2. New to Lucia? The <a href="/resources/quick-start/">Quick Start</a> gets you going.</p>
     <div class="reihe"><button type="button" class="leise" data-zu>Not now</button></div>
   </div>
   <div id="holen-andere" hidden>
@@ -683,8 +690,7 @@
   }
   var L = window.LUCIA || { betaOnline: false, geraet: "andere" };
   // Die Karte des Geraets, das zuschaut, steht vorn.
-  // VORERST NUR IPHONE (261115): Mac und iPad kommen noch, ihre Karte fuehrt zur Warteliste.
-  var vorn = L.geraet === "iphone" ? "iphone" : "";
+  var vorn = L.geraet === "iphone" ? "iphone" : (L.geraet === "mac" || L.geraet === "ipad") ? "mac" : "";
   if (vorn) { var kv = document.getElementById(vorn); if (kv) kv.classList.add("vorn"); }
   document.querySelectorAll(".frueh").forEach(function (b) {
     b.addEventListener("click", function () {

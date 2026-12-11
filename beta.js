@@ -3,7 +3,7 @@
 // true:  die Knoepfe fuehren zu TestFlight, /mac zeigt die Schritte.
 // Umlegen, sobald Mac- UND iPhone-Build in TestFlight liegen.
 window.LUCIA = {
-  betaOnline: false,
+  betaOnline: true,
   testflightApp: "https://apps.apple.com/app/testflight/id899247664",
   join: "https://testflight.apple.com/join/BrkD2jyF",
   // Welches Geraet schaut zu? Safari am iPad gibt sich als Mac aus; den
