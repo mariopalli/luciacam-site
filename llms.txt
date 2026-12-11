@@ -1,0 +1,33 @@
+# Lucia
+
+> Lucia is a camera app for iPhone that captures a RAW negative and develops a print with the look you choose. Lucia RAW Studio is its companion for Mac and iPad.
+
+The whole guide as one text file: https://luciacam.app/llms-full.txt
+
+## Guide
+
+- [Quick Start](https://luciacam.app/resources/quick-start/): Lucia has two screens you need to know: the camera, where you shoot, and the editor, where you look at a photo and change it.
+- [Ask your AI](https://luciacam.app/resources/ask-your-ai/): Use ChatGPT, Claude or another assistant? Hand it this manual.
+- [How Lucia thinks](https://luciacam.app/resources/hello/): Lucia captures a RAW negative and develops a print with the look you choose. Change the look any time. The negative stays untouched. The print is what you export.
+- [Install the beta](https://luciacam.app/resources/install/): Lucia is still in beta, and as long as it is, it's free.
+- [Film simulations](https://luciacam.app/resources/film-simulations/): A film simulation is the color science of your picture.
+- [Presets](https://luciacam.app/resources/presets/): A preset is a whole recipe: film simulation, grain, white balance, tone, everything.
+- [The viewfinder](https://luciacam.app/resources/viewfinder/): Five things on top, three rows below, one viewfinder in between.
+- [Every control](https://luciacam.app/resources/controls/): One by one, in the order of the numbers.
+- [A word on video](https://luciacam.app/resources/video/): Video works like photos: shoot, then edit the look afterwards.
+- [Image settings](https://luciacam.app/resources/menu/): Press MENU and the panel slides up under the viewfinder.
+- [Look](https://luciacam.app/resources/look/): Format, film, dynamic range and grain.
+- [Color and white balance](https://luciacam.app/resources/color/): 
+- [Tone and detail](https://luciacam.app/resources/tone/): 
+- [Lens and export](https://luciacam.app/resources/lens-export/): 
+- [Lucia RAW Studio](https://luciacam.app/resources/raw-studio/): Lucia for Mac and iPad.
+- [Lucia Link](https://luciacam.app/resources/lucia-link/): Lucia Link is the connection between your devices.
+- [Tethering](https://luciacam.app/resources/tethering/): Shoot on your iPhone, and the photo lands on your Mac.
+- [Storage and budget](https://luciacam.app/resources/storage/): RAW negatives are big, chunky files, and your iPhone shouldn't have to carry all of them.
+- [About Lucia](https://luciacam.app/resources/about/): The red button at the end of the menu.
+- [The library](https://luciacam.app/resources/library/): Press PLAY.
+- [Stars](https://luciacam.app/resources/stars/): Swipe up on a photo to give it stars. Swipe down to take them away.
+- [The editor](https://luciacam.app/resources/editor/): Tap a photo and you're in the editor.
+- [Export and trash](https://luciacam.app/resources/export/): Export is how a photo leaves Lucia.
+- [The map](https://luciacam.app/resources/map/): Every photo, where you took it.
+- [Good to know](https://luciacam.app/resources/good-to-know/): 

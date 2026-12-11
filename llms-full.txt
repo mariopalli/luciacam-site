@@ -1,0 +1,699 @@
+# Lucia Guide
+
+The guide to Lucia, a camera app for iPhone, and to Lucia RAW Studio for Mac and iPad.
+Buttons and menu rows are written the way the app shows them.
+
+## Quick Start
+Link: https://luciacam.app/resources/quick-start/
+
+Lucia has two screens you need to know: the camera, where you shoot, and the editor, where you look at a photo and change it. Here are both, and then nine steps to your first picture.
+
+### The camera
+This is where Lucia opens. What you see in the viewfinder is the finished picture, with the look already on it.
+[Screenshot: Camera screen, https://luciacam.app/resources/img/qscamera.webp]
+- 1 Viewfinder: Tap where it should be sharp.
+- 2 EV wheel: Turn it to make the picture brighter or darker.
+- 3 Preset key: Your looks. Tap it to choose one.
+- 4 Focal lengths: Your lenses. Tap one a second time for 14 or 50.
+- 5 Shutter: Takes the picture.
+- 6 PLAY: Opens your library.
+- 7 MENU: Every image setting, from film simulation to grain.
+
+### The editor
+Press PLAY, tap a photo and you're here. Everything you set in the camera can still be changed, because Lucia keeps the negative.
+[Screenshot: Editor screen, https://luciacam.app/resources/img/qseditor.webp]
+- 1 Your photo: Swipe left or right for the next one, up or down for stars.
+- 2 BEFORE: Shows the photo as shot. Appears once you've changed something.
+- 3 EXPORT: Sends the print to your camera roll.
+- 4 Stars: Your rating.
+- 5 PRESET: Changes the whole look with one tap.
+- 6 The menu: The same rows as in the camera, plus exposure and crop.
+
+### Nine steps to your first photo
+- Install Lucia: Open luciacam.app on your iPhone and tap Get the beta. TestFlight first, then Lucia.
+- Say yes three times: Camera, location, microphone. iOS asks for each one.
+- Get Fuji's film simulations: The first start offers it. They are free, and nine more presets appear with them. You can also do it later.
+- Pick a preset: Tap the key right of the EV wheel. C1 PHOTO is a good start. With Fuji's films installed, try Kodachrome 64.
+- Pick a lens: 35 is the classic. Tap it a second time for 50.
+- Tap, turn, shoot: Tap where it should be sharp. Turn the EV wheel until the brightness feels right. Press the shutter. What you see is what you get.
+- Look at it: Press PLAY and tap your photo. Swipe up on it to give it stars.
+- Change your mind: Not the right look? Tap PRESET in the editor and choose another one. The negative stays untouched.
+- Export: Tap EXPORT. The picture lands in your camera roll, in an album called Lucia.
+
+### Five things for day one
+- Your photos stay in Lucia. Only what you export goes to your camera roll.
+- Double-tap the EV wheel to set it back to 0.
+- Double-tap a label in the menu to reset that value.
+- Shoot RAW S. Take RAW L for landscapes.
+- Have a Mac or iPad? Lucia RAW Studio is free and keeps the negatives your iPhone has no room for. Set it up when you're ready.
+
+## How Lucia thinks
+Link: https://luciacam.app/resources/hello/
+
+Lucia captures a RAW negative and develops a print with the look you choose. Change the look any time. The negative stays untouched. The print is what you export.
+If you understand these two things, you understand most of Lucia.
+
+#### The negative
+The RAW file your iPhone recorded. It holds everything the sensor saw and it never changes, whatever you do to the picture later. Lucia keeps it underneath every photo.
+
+#### The print
+The finished picture, with your film simulation, your grain and your tone on it. It's what you see in the viewfinder, what sits in your library, and what you export and share.
+That means nothing you set is ever final. You can shoot in Classic Chrome today and switch the same photo to Acros next month, and you lose nothing on the way.
+Your photos go to the Lucia library first, not to your camera roll. There you edit, rate and export the ones really worth sharing. That keeps Lucia fast and your camera roll clean.
+[Screenshot: Opening image, https://luciacam.app/resources/img/hero.webp]
+
+## Install the beta
+Link: https://luciacam.app/resources/install/
+
+Lucia is still in beta, and as long as it is, it's free. Until the App Store version is out, Lucia comes through TestFlight, Apple's app for beta versions.
+- Open luciacam.app on your iPhone: Tap Get the beta. It has to be the iPhone, because TestFlight installs on the device you open the link on.
+- Install TestFlight: Tap Get TestFlight. It's free. Already have it? Go straight to the next step.
+- Install Lucia: Come back to the page and tap Get Lucia. TestFlight opens and installs it.
+- Open Lucia: A few slides walk you through the first start. They also offer to install Fuji's film simulations right away. Say yes, it's the fun part.
+
+#### Three permissions
+iOS asks for each one. Lucia uses them for this and nothing else.
+| Permission | What for |
+| Camera | Lucia needs this one. |
+| Location | Saves where a photo was taken. Without it, the map stays empty. |
+| Microphone | Sound for your videos. |
+| Photos | Comes later, when you export your first photo. "Add Photos Only" is enough. |
+| Local network | Comes when you pair a Mac or iPad. Allow it, or pairing and sync can't work. |
+
+#### Careful
+Don't delete Lucia to "reinstall" it. Deleting the app deletes the library on that iPhone. Updates arrive through TestFlight and keep everything in place.
+If something feels off, send me a screenshot through TestFlight or write to hello@luciacam.app. And please keep sending me your pictures.
+
+## Film simulations
+Link: https://luciacam.app/resources/film-simulations/
+
+A film simulation is the color science of your picture. Technically speaking it's a LUT, but you can think of it as the film you load into your camera.
+Three are included and ready to shoot: Lucia Photo, Lucia Cine and Lucia Monochrome. They instantly make your photos look more organic than the standard iPhone HDR thing.
+
+### Get Fuji's film simulations
+Fujifilm offers its legendary film simulations as a free download. Lucia can't ship them itself, but it installs them for you in one go.
+- Open the film menu: MENU › FILM EMULATION. Scroll to the bottom.
+- Tap Get Fujifilm Film Simulations: Fujifilm's download page opens: fujifilm-x.com/en-us/support/download/lut
+- Download the GFX ETERNA 55 LUT pack: It's a.zip. Leave it zipped.
+- Come back and tap Import LUTs: Pick the.zip. Lucia unpacks it and installs every film simulation in one step.
+Lucia recognises Fuji's films, gives them their proper names and badges and sorts them into COLOR and MONOCHROME.
+| Film | Badge | Group |
+| Provia | STD | Color |
+| Velvia | V | Color |
+| Astia | S | Color |
+| Classic Chrome | C | Color |
+| Reala Ace | RA | Color |
+| Classic Neg | Cn | Color |
+| Eterna | ET | Color |
+| Acros | A | Monochrome |
+Pro Neg Std and Eterna Bleach Bypass are recognised too, if you import them from another Fuji pack.
+
+### Downloaded on your Mac instead?
+Send the.zip to your iPhone with AirDrop, save it to Files and pick it with Import LUTs. Or share the link above with yourself and download it on the phone.
+
+### Any other LUT
+Lucia is an open system. Import LUTs takes any.cube file. LUTs Lucia doesn't know land under IMPORTED and keep their names.
+- Touch and hold an imported LUT to rename or delete it.
+- Input color space tells Lucia which log curve the LUT expects. Fuji LUTs use F-LOG2. Looks built for iPhone footage usually use APPLE LOG.
+- EDIT lets you drag the films into your own order.
+
+## Presets
+Link: https://luciacam.app/resources/presets/
+
+A preset is a whole recipe: film simulation, grain, white balance, tone, everything. This is the most important thing to set up. Pick one and shoot.
+
+### Three are included
+| Slot | Preset | Badge | What it is |
+| C1 | Lucia Photo Base | PHOTO | The standard look for photos. Grain Strong, Large. |
+| C2 | Lucia Cine Base | CINE | The standard look for video. Grain Weak, Large. |
+| C3 | Lucia Monochrome | MONO | Black and white. Grain Strong, Large. |
+Base means exactly that. Apart from film and grain every value sits at zero, so it's a clean place to start building your own preset.
+
+### Nine more with Fuji's films
+The moment Fuji's film simulations are installed, nine film recipes appear at the end of your preset list. These are recipes I shoot with myself on my Fuji cameras.
+| Preset | Badge | Built on |
+| Reggie's Portra | POR | Classic Chrome |
+| Kodachrome 64 | KC64 | Classic Chrome |
+| Easy Reala Ace | EASY | Reala Ace |
+| Street Ace | STRA | Reala Ace |
+| Reggie's Superia | SUPE | Classic Neg |
+| Classic Cuban | CUBA | Classic Neg |
+| Creamy Negative | CREAM | Classic Neg |
+| Cinestill 800T (Nightshots) | 800T | Eterna |
+| Kodak Tri-X 400 | TRIX | Acros |
+A preset whose film is missing shows FILM SIMULATION NOT INSTALLED. Install the film and it works.
+
+### Choosing a preset
+Tap the preset key right of the EV wheel, or MENU › PRESET. The viewfinder changes instantly. The key shows the slot and the badge, like C1 PHOTO.
+
+### Making your own
+- Set your look: In the menu: film, grain, white balance, tone curve, whatever you like.
+- Open the preset list: Tap Save current as Preset.
+- Name it: Pick a slot, a name and a badge of up to four characters. The badge is what the viewfinder key shows.
+Lucia says what it's about to do: SAVE CURRENT AS NEW PRESET on a free slot, UPDATE EXISTING PRESET on a used one. There are 40 slots.
+- Touch and hold a preset to rename, delete or share it.
+- EDIT lets you drag presets into your own order.
+- The PRESET row turns red when your settings match a preset exactly.
+- Presets sync to your Mac and iPad through iCloud.
+
+### Sharing a preset
+Every preset has a card with its values. Share as card saves the card as an image. Anyone with Lucia can read the recipe straight from it with Import Preset from image.
+Cards can carry Lucia's own films and the Fuji film simulations. A preset built on another imported LUT can't travel as a card.
+
+## The viewfinder
+Link: https://luciacam.app/resources/viewfinder/
+
+Five things on top, three rows below, one viewfinder in between. The layout never rotates. Only the labels turn when you tilt the phone.
+- 1 Flash: Off or on.
+- 2 Aspect ratio: Eight formats, from 3:2 to XPan.
+- 3 Burst: Four frames in a second.
+- 4 RAW S / RAW L: 12 or 48 megapixels.
+- 5 AE-L: Exposure lock.
+- 6 EV wheel: Exposure compensation, ±3 stops.
+- 7 Preset key: Quick access to your presets.
+- 8 Grid: Thirds, grid, mark, cross and the level.
+- 9 Focal lengths: 18, 24, 35 and tele. Tap twice for 14 and 50.
+- 10 White balance: Auto, the classics and Kelvin.
+- 11 PLAY: Opens the library.
+- 12 Shutter: Or a volume button. Or Camera Control.
+- 13 Video: Switches to video mode.
+- 14 MENU: Image settings. Part three.
+
+#### Taking a picture
+- Tap to focus. A small square marks the spot and turns green when it's sharp. Tapping sets focus only. It never touches your exposure.
+- Faces get a white box and take over the focus when they are big enough in the frame. Tap a face to make it the one that counts.
+- Turn the EV wheel to brighten or darken. What the viewfinder shows is what you get.
+- Press the shutter. A short blackout marks the frame. The little light next to the Dynamic Island blinks red while Lucia saves and turns green when it's done.
+Lucia hides the iOS status bar on purpose. You don't need a clock or a battery icon while you're taking a picture.
+
+## Every control
+Link: https://luciacam.app/resources/controls/
+
+One by one, in the order of the numbers. A key that glows red tells you something is switched away from standard.
+
+### 1 Flash
+Tap the bolt. White and crossed out is off, red is on. On means the real flash with a metering pre-flash, so the exposure fits. Off is the default, and for most pictures the better choice.
+
+### 2 Aspect ratio
+Tap the icon and the format drawer opens. Tap a row and the viewfinder masks to the new shape right away. The icon turns red for anything other than 3:2.
+The format only shapes the print. The negative always keeps the full 4:3 sensor, so you can recrop later in the editor without losing anything.
+65:24 is a thin slice of the frame, so Lucia switches to RAW L for it and back when you leave.
+
+### 3 Burst
+Tap the icon to arm it. A red BURST appears in the viewfinder. One press of the shutter now takes four frames in about a second. You don't hold the button. A second press stops the series, and the frames already taken stay.
+Exposure, white balance and focus are locked for the series, so the four frames match. Burst works in RAW S. Arming it switches RAW L to S and brings L back when you turn burst off.
+
+### 4 RAW S / RAW L
+Tap to switch. RAW S is 12 megapixels and white. RAW L is 48 megapixels and red.
+
+#### My recommendation
+Shoot RAW S. It develops faster, takes about a third of the space and honestly looks great. Switch to RAW L for landscapes and anything you want to print big or crop hard.
+
+### 5 AE-L
+The exposure lock. Tap it and Lucia freezes the current exposure, so it won't drift while you re-frame. The lock turns red. Tap again to release.
+Good for a bright sky behind a subject: point at what should be right, lock, re-frame, shoot.
+
+### 6 EV wheel
+Exposure compensation, from −3 to +3 stops in fine steps of a tenth. Turn it to taste. You feel a click at every step and a stronger one at full stops and at zero.
+Double-tap the wheel to reset it to 0.
+
+### 7 Preset key
+Shows the active preset: slot on top, badge below. Tap it and your preset list slides in. More in Presets.
+
+### 8 Grid
+Tap for the grid drawer. The icon turns red when a grid is on.
+| Row | What you get |
+| OFF | No lines. |
+| 3×3 | Thirds. |
+| 4×6 | A fine grid of 24 fields. The standard. |
+| MARK | A small mark in the center. |
+| CROSS | A center cross, two full lines. |
+| LEVEL | A switch of its own. Works together with any grid. |
+LEVEL is a horizon line in the viewfinder. The middle piece tilts with the phone. When you're straight, it turns red and clicks into place. Hold the phone level front to back as well and the whole line turns red with a stronger click.
+Lucia remembers the angle at the moment you pressed the shutter. STRAIGHTEN › AUTO in the editor uses it.
+
+### 9 Focal lengths
+Four positions, like four primes in your bag. And two of them have a second lens behind them.
+| Key | Lens | Tap again |
+| 18 mm | Ultra wide, slightly cropped for cleaner edges. | 14 mm, the whole ultra wide. |
+| 24 mm | The main camera, all of it. |  |
+| 35 mm | The classic. A crop of the main camera. | 50 mm, a real sensor crop. |
+| Tele | The telephoto lens. Reads 80, 100 or 120 mm, depending on your iPhone. |  |
+Tap the selected lens a second time and 18 becomes 14, 35 becomes 50. Two small dots under the number show which of the two is active. Lucia remembers your choice.
+
+### 10 White balance
+The key shows WB AUTO in grey, or a red code when you've chosen something else. Tap for the drawer.
+| Code | Setting |
+| AWB | Auto white balance. Right for most frames. |
+| DAY | Daylight. |
+| SHD | Shade. |
+| CLD | Cloudy. |
+| INC | Incandescent. |
+| FL1 · FL2 · FL3 | Fluorescent 1, 2 and 3. |
+| K | Kelvin, 2500 to 10000 K. Drag the slider and you're in Kelvin. |
+Custom white balance and WB shift live in the menu and the editor. See Color and white balance.
+
+### 11 PLAY
+Opens the library. Your last shot glows in the key for a few seconds, so you know it arrived.
+
+### 12 Shutter
+The white circle. The volume buttons and Camera Control release too. Lucia has its own shutter click.
+With a menu open, the buttons close the menu first, so you don't take a picture by accident.
+
+### 13 Video
+The small red dot next to the shutter switches to video mode. The red button grows and becomes record. The shutter shrinks to a white dot, and tapping it takes you back to photos.
+
+## A word on video
+Link: https://luciacam.app/resources/video/
+
+Video works like photos: shoot, then edit the look afterwards. Your look is never burned in.
+- Lucia records a 4K Apple Log master and grades it afterwards, with the same presets and films.
+- 24, 25, 30, 50, 60 and 120 fps, with a 180 degree shutter.
+- Clips have their own library and their own editor. They stay in Lucia until you export them.
+- Export graded as HEVC, or as Log for your grading software: Apple Log, F-Log, F-Log2 or S-Log3.
+- Swipe up or down in the video viewfinder for a live histogram.
+- Video has its own menu, its own look and its own aspect ratio. Your photo settings stay where they are.
+
+## Image settings
+Link: https://luciacam.app/resources/menu/
+
+Press MENU and the panel slides up under the viewfinder. Every change is visible live, before you shoot.
+The same menu is the editor in the library. What you learn here, you use there.
+- A row with an arrow opens a drawer. A row with a value cycles through its options when you tap it.
+- A small red dot next to a label means the value was changed.
+- Double-tap a label to reset that one value.
+| Row | Options | Standard |
+| Preset | Your preset list | C1 PHOTO |
+| RAW | S · 12 MP, L · 48 MP | S |
+| Aspect Ratio | Eight formats | 3:2 |
+| Film Emulation | Your films | Lucia Photo |
+| Dynamic Range | D100, D200, D400, DAUTO | D100 |
+| Grain | Off, Weak, Strong, Very Strong | Strong |
+| Grain Size | Small, Large, Very Large | Large |
+| Color Depth Effect | Off, Weak, Strong | Off |
+| Color Effect Blue | Off, Weak, Strong | Off |
+| White Balance | Auto, six classics, Kelvin | AWB |
+| WB Shift | R −9 to +9, B −9 to +9 | R0 B0 |
+| Tone Curve | Highlight and Shadow, −2 to +4 | H 0 · S 0 |
+| Black Point | Soft, Hard | Soft |
+| RAW Boost | Off, On | Off |
+| Color | −4 to +4 | 0 |
+| Sharpness | −4 to +4 | 0 |
+| Clarity | −5 to +5 | 0 |
+| Noise Reduction | −4 to +4 | 0 |
+| Lens Correction | Off, On | Off |
+| Export Format | HEIC 10-bit, JPEG 8 bit | HEIC |
+| Tethering | Connect to a Mac | Off |
+| Mac & iPad | Pairing | Off |
+| About Lucia | Budget, links, a friend |  |
+Standard means the values of C1, Lucia Photo Base.
+
+## Look
+Link: https://luciacam.app/resources/look/
+
+Format, film, dynamic range and grain. These are the big decisions for your look.
+
+### Preset (Your list)
+Opens your presets. A preset sets everything below in one tap. See Presets.
+
+### RAW (S · 12 MP (Faster) / L · 48 MP (Better Quality))
+The size of the negative. We recommend RAW S. It's faster, a third of the size and plenty for almost everything. Take RAW L for landscapes, where fine detail carries the picture.
+The 50 mm and the telephoto always shoot 12 megapixels. INFO in the editor shows the real megapixels of every photo.
+
+### Aspect Ratio (3:2 · 4:3 · 1:1 · 7:6 · 16:9 · 1:2 · 1:2.35 · 65:24)
+The same drawer as the icon on top. See Aspect ratio for all eight shapes.
+
+### Film Emulation (Your films)
+The film you load. Tap a film and the viewfinder changes instantly. At the bottom of the drawer: Import LUTs to add your own, and Get Fujifilm Film Simulations for Fuji's free pack. The full story is in Film simulations.
+
+### Dynamic Range (D100 · D200 · D400 · DAUTO)
+Opens the shadows and takes the bright tones down a little. The picture gets calmer and holds more in a contrasty scene. Black stays black, white stays white.
+| Level | What it does |
+| D100 | Off. The standard. |
+| D200 | Gentle. |
+| D400 | Stronger. For hard light. |
+| DAUTO | An automatically balanced dynamic range setting. |
+
+#### Good to know
+Changing the dynamic range can change the brightness of the picture slightly. Bring it back with the EV wheel, or with EXPOSURE in the editor.
+Dynamic Range shapes the tones of the print. It can't bring back a highlight the sensor never recorded.
+
+### Grain (Off · Weak · Strong · Very Strong)
+Lucia's grain follows a luminance curve, so it behaves the way grain does on real film. It isn't one flat layer over the picture. How much grain you see depends on how bright that part of the image is.
+- Full in shadows and midtones. That's where film grain lives, and where it gives a picture its texture.
+- A falloff toward the highlights. The brighter it gets, the less grain there is. Skies, skin in the sun and white walls stay clean.
+- Fine and dense. Every pixel gets its own grain, so you don't get clumps or a carpet lying over the picture.
+- Mostly brightness, barely color. It reads as film, not as sensor noise.
+- The same at every ISO. Strong in bright daylight is Strong at night.
+The grain is laid on the finished print, never on the negative. Take it off any time.
+
+### Grain Size (Small · Large · Very Large)
+How coarse the grain is. Size and strength play together: Small stays tight and crisp, Large gives it body.
+Strong and Large is my standard. You clearly see it, but it never gets in the way. Weak and Small is barely there and takes the digital edge off. Very Strong and Very Large is pushed film, made for black and white and the night.
+
+## Color and white balance
+Link: https://luciacam.app/resources/color/
+
+
+### Color Depth Effect (Off · Weak · Strong)
+Gives strong colors more depth. Saturated reds, oranges and greens get a touch darker and richer, so they keep their shading instead of turning into a flat, loud area. Think of a red car in the sun.
+
+### Color Effect Blue (Off · Weak · Strong)
+The same idea, for blue only. Skies and water get deeper and more defined.
+
+### White Balance (AWB · DAY · SHD · CLD · INC · FL1 · FL2 · FL3 · K)
+Auto is right for most frames. The classics are for when you want the color of the light fixed: Daylight, Shade, Cloudy, Incandescent and three kinds of Fluorescent. Kelvin lets you dial the temperature yourself, from 2500 to 10000 K.
+
+#### Custom white balance
+Custom is measured on the photo, so it lives in the editor.
+- Open the photo in the editor: WHITE BALANCE, then tap the eyedropper on top of the drawer.
+- Move the loupe to something neutral: A white wall, a grey street, a shirt. Lucia shows the whole photo for this, uncropped.
+- Let go: Lucia measures the spot and applies it. Not happy? Move the loupe again.
+
+### WB Shift (R −9 to +9 · B −9 to +9)
+A fine tint on top of any white balance, set on a grid. Left and right is red, up and down is blue. The value reads like a recipe: R+2 B−4.
+This is where film recipes get their character. A little red and less blue makes it warm. The other way makes it cool.
+
+## Tone and detail
+Link: https://luciacam.app/resources/tone/
+
+
+### Tone Curve (Highlight −2 to +4 · Shadow −2 to +4)
+Lucia has no contrast slider. It has two: one for the highlights and one for the shadows. The curve is drawn live while you set it.
+- Highlight plus makes the bright tones brighter and harder. Minus makes them softer.
+- Shadow plus makes the dark tones darker and harder. Minus opens them up.
+Both up is classic contrast. Both down is soft and gentle. Mixing them is where it gets interesting: soft highlights with deep shadows, for example.
+
+### Black Point (Soft · Hard)
+Where black sits. Soft is the standard: the darkest tones are lifted a touch, so black is never a hole. It reads like a print on paper. Hard gives you deep, true black.
+
+### RAW Boost (Off · On)
+Helps in tricky mixed light: a dark room with a bright window, a face against the sun. It opens the dynamic range by lifting shadows locally and holding back the highlights.
+
+#### Honest note
+RAW Boost is a computational step, and normally Lucia leaves that kind of thing out on purpose. So use it when a scene really needs it, but don't leave it on by default.
+
+### Color (−4 to +4)
+Saturation. Plus is richer, minus is quieter.
+
+### Sharpness (−4 to +4)
+How crisp edges are. A little minus looks more like film. Many of my recipes sit at −2.
+
+### Clarity (−5 to +5)
+Contrast in the midtones. Plus adds bite and texture. Minus gives a soft glow, good for night and skin.
+
+### Noise Reduction (−4 to +4)
+How much Lucia smooths noise at high ISO. Minus keeps more texture, plus is cleaner. My film recipes use −4: with grain on top, a little texture underneath looks right.
+
+## Lens and export
+Link: https://luciacam.app/resources/lens-export/
+
+
+### Lens Correction (Off · On)
+Every lens gets a little darker toward the corners. Lens Correction takes that out.
+- Off, the standard: the lens keeps its character. A slight vignette, clearer on the wide lenses, barely there on the telephoto. It helps a picture, because it holds the eye in the frame.
+- On: corrected. Even brightness from corner to corner, no vignette at all.
+Lucia stamps the choice into each photo when you shoot. Flipping the switch later never changes pictures you already took. You can still change it per photo in the editor.
+
+### Export Format (HEIC 10-bit · JPEG 8 bit)
+How the print is saved. It never touches the negative.
+| Format | Depth | Take it when |
+| HEIC | 10-bit | The standard. Smoother gradients in skies and lifted shadows, smaller files. |
+| JPEG | 8 bit | It has to open everywhere, on anything. |
+
+## Lucia RAW Studio
+Link: https://luciacam.app/resources/raw-studio/
+
+Lucia for Mac and iPad. The same library, the same looks, on a big screen. View, rate and edit there, and every change follows on your iPhone.
+It's free. And your Mac can also keep the negatives your iPhone has no room for.
+
+### Install it
+- Open luciacam.app/mac on your Mac or iPad: On the device itself. Lucia installs where you open the link.
+- Install TestFlight: Apple's app for beta versions. Free, from the App Store.
+- Install Lucia: Back on the page, press Get the beta. TestFlight offers the version for this device.
+Reading this on your iPhone? In Lucia, MENU › MAC & IPAD › GET LUCIA FOR MAC AND IPAD sends the link to wherever you need it.
+
+### Pair it with your iPhone
+You only have to do this once.
+- Open Lucia on your iPhone: Close to your Mac or iPad, with Wi-Fi switched on. Keep it open.
+- Press PAIR IPHONE on the Mac or iPad: Your iPhone notices and shows a four-digit code by itself.
+- Enter the code: On the Mac or iPad. The code is valid for three minutes.
+- Allow the local network: iOS and macOS both ask. Say yes, so your devices find each other.
+Your first sync starts. It takes a while the first time. After that only new photos travel.
+
+#### If no code shows up
+On the iPhone: MENU › MAC & IPAD › PAIR. Keep Lucia open on that screen.
+Still nothing on the Mac? System Settings › Privacy & Security › Local Network › Lucia on.
+- PAIR ANOTHER adds a second device, an iPad next to your Mac for example.
+- UNPAIR ALL forgets every paired device.
+- On the Mac, pairing also lives in the menu bar: File › Devices.
+- An iPad pairs with a Mac the same way: DEVICES › PAIR MAC.
+
+## Lucia Link
+Link: https://luciacam.app/resources/lucia-link/
+
+Lucia Link is the connection between your devices. You don't need a cable and nothing goes through the cloud. Your photos travel directly from one device to the other.
+Once set up, Lucia Link connects by itself whenever your devices are close and Lucia is open on both. That last part matters: the iPhone syncs while Lucia is open on it.
+
+### What travels where
+| Over | What |
+| Lucia Link | Negatives, prints, clips, edits, ratings, presets and your film simulations. Directly between your devices. |
+| iCloud | Ratings, edits, presets and albums. Never your photos. |
+So a star you give on the Mac shows up on the iPhone, even when the two aren't near each other. The pictures themselves only ever move over Lucia Link.
+
+### Syncing
+On the Mac or iPad, hit SYNC NOW. One pop-up tells you what will happen: how many negatives come over, how many prints, how much space is freed up. You get that one pop-up and not a chain of questions.
+Your iPhone's screen turns red and shows the Link screen: the photo that's travelling right now, a progress bar and two buttons.
+- STOP TRANSFER stops sending. Nothing is lost, the rest comes next time.
+- SHOW LUCIA brings the camera back while the sync runs on.
+On a personal note: it's very satisfying to see them images fly over. You'll see.
+The Link screen also appears on its own when a device is connected and you haven't touched the iPhone for a few seconds. Keep Lucia open while syncing.
+
+## Tethering
+Link: https://luciacam.app/resources/tethering/
+
+Shoot on your iPhone, and the photo lands on your Mac. Full size, a moment after you pressed the shutter.
+Made for the studio, a portrait session or a client looking over your shoulder.
+- On your Mac: Open Lucia and choose Window › Tether.
+- On your iPhone: MENU › TETHERING, then tap your Mac in the list.
+- Shoot: Paired over Lucia Link already? Then that's it, no code needed. Otherwise enter the code the Tether window shows.
+A red TETHERING appears in the top right of the viewfinder while you're connected. Every photo appears on the Mac as soon as it is developed, with a filmstrip of the session below.
+- With Lucia Link connected, the Mac imports the negative too and the photo is in your library right away.
+- Without it, you see the print. The negative stays on the iPhone until the next sync.
+- On the Mac, the space bar holds the current picture while you keep shooting.
+- DISCONNECT on the iPhone or END TETHERING on the Mac ends the session.
+
+## Storage and budget
+Link: https://luciacam.app/resources/storage/
+
+RAW negatives are big, chunky files, and your iPhone shouldn't have to carry all of them. When space runs low, Lucia moves the negatives of your older photos to your Mac or iPad automatically.
+One device is the home of your negatives and keeps every single one. That's your Mac, unless you say otherwise. Your iPhone keeps as many as its budget allows and frees up space by itself. Five star photos and the last two weeks always stay, even when that goes over the budget.
+
+### Pick a size
+In ABOUT LUCIA, under NEGATIVES ON THIS IPHONE. Lucia picks a sensible one when you pair and tells you.
+| Budget | Space for negatives | Roughly |
+| Small | 15 GB | About 500 negatives. |
+| Medium | 30 GB | About 1,000. The usual suggestion. |
+| Large | 90 GB | About 3,000. |
+| No limit | all | Everything stays on your iPhone. |
+Clips count into the same budget. 15 GB means 15 GB. Because clips are so big, a five star clip is the last to go, but it doesn't stay for good.
+
+### Which negatives stay
+Lucia keeps your best and your newest. Stars decide, and so does age.
+| Photo | How long it stays |
+| The last two weeks | Always. They never leave, whatever the budget says. |
+| ★★★★★ | Always. Five stars keep the negative on your iPhone, whatever the budget says. |
+| ★★★★ | Twelve months longer than an unrated photo. |
+| ★★★ | Nine months longer. |
+| ★★ | Six months longer. |
+| ★ | Three months longer. |
+| No stars | Oldest first. |
+| Rejected | First of all. |
+The short version: each star keeps a photo three months longer, and five stars keep it for good. Newer photos stay before older ones. There is no fixed date. A negative only leaves when the budget is actually full.
+
+#### Nothing is deleted
+A negative only leaves your iPhone once a safe copy exists somewhere else. A print of the photo, your stars and your edits always stay on your phone, so you can still share on the go.
+
+### Getting a negative back
+Open a photo whose negative lives elsewhere and Lucia fetches it from your Mac or iPad over Lucia Link. A small spinner shows on the photo, and after a few seconds it's fully editable again.
+Give an older photo five stars and Lucia brings its negative back to your iPhone at the next sync.
+Small marks on a tile tell you where a negative lives when it's out of reach right now: ON MAC, ON IPAD, ON DRIVE.
+
+### Choosing the home
+On your Mac or iPad, in Library Overview. Your Mac, your iPad or your iPhone can be the home. Choosing a new one starts a move: the new home collects every negative first and only takes over once it has them all.
+
+### Backup on the go
+On the road without a Mac? Connect a compatible SSD to your iPhone.
+- Open the library and tap the drive icon: Top right. It turns red when a drive is connected and pulses as long as something isn't backed up yet.
+- Pick a folder, once: Lucia creates "Lucia Archive" inside it. iPhone and Mac use the same folder.
+- Confirm: One pop-up lists what gets copied and how much space is freed up. Tap Back up.
+The drive is a complete library on its own. Folders by year, month and day, named after the place you shot: Photos/2026/10 October/2026-10-07 Zadar. Every photo travels as negative, print and recipe.
+
+## About Lucia
+Link: https://luciacam.app/resources/about/
+
+The red button at the end of the menu. It's a small page with three useful things on it.
+
+### Negatives on this iPhone (Small · Medium · Large · No limit)
+Your storage budget. Appears once a Mac, an iPad or a drive is set up, because the negatives need a second place to go. Below it Lucia tells you how many negatives are on the phone right now and how much they weigh. Everything else is in Storage and budget.
+
+### Get Lucia for Mac and iPad (Until you're paired)
+Sends the link luciacam.app/mac to your Mac or iPad. Disappears once a device is paired.
+
+### Send Lucia to a friend (Opens WhatsApp)
+Opens WhatsApp with a ready-made invitation: two links, TestFlight first, then Lucia. Pick a friend and send. No WhatsApp? The normal share sheet opens with the same text.
+If you enjoy Lucia, please let other people know. It helps a ton.
+
+### Instagram (@luciacam.app)
+New looks and updates turn up there first. Tag me and I'll come and have a look.
+[Screenshot: About Lucia, https://luciacam.app/resources/img/about.webp]
+
+## The library
+Link: https://luciacam.app/resources/library/
+
+Press PLAY. Everything you shot, newest first, in one grid.
+The library opens where you left it. Tap the very top of the screen to jump to the newest photo.
+- 1 Back: To the camera.
+- 2 LIBRARY: And how many photos you see. Turns red when a filter is on.
+- 3 Drive: Backup to an SSD. Red when connected, pulsing when there's something to back up.
+- 4 Import: Brings RAW files from your camera roll into Lucia.
+- 5 Select: Pick several photos to export, delete or paste settings.
+- 6 Calendar: Filter by date.
+- 7 Stars: Filter by rating. The trash lives here too.
+- 8 Map: All your photos on a map.
+- 9 Scroll handle: Drag it to fly through the years. A date bubble shows where you are.
+
+### What the tiles tell you
+| Mark | Meaning |
+| Red dot, top left | Edited since you shot it. |
+| Green dot, top left | Exported with exactly these settings. |
+| White dots, bottom right | Stars, one dot each. |
+| One red dot, bottom right | Rejected. |
+| ON MAC, ON IPAD, ON DRIVE | The negative lives there and isn't reachable right now. |
+
+### Pick a date
+Tap the calendar. Tap days on and off, or swipe across several. APPLY shows only those days, CLEAR shows everything again.
+
+### Select several
+Tap the checkbox on top, or simply drag across the tiles. Then: SELECT ALL, PASTE SETTINGS, DELETE or EXPORT.
+
+## Stars
+Link: https://luciacam.app/resources/stars/
+
+Swipe up on a photo to give it stars. Swipe down to take them away. That's really all there is to it.
+It works in the editor and in full screen. The further you swipe, the more stars: one for each short stretch, up to five. You feel a tick for every star, and five stars show on the photo while you swipe.
+- Swipe up: one to five stars.
+- Swipe down: fewer stars.
+- Swipe down past zero: rejected. A red X marks it.
+Lucia only reacts to a clearly vertical swipe, so paging left and right never rates by accident.
+Stars are more than a note to yourself. They decide which negatives stay on your iPhone the longest, and five stars keep a negative there for good, see Storage and budget.
+
+### Filter by stars
+Tap the star at the bottom of the library. A filter row opens.
+| Control | What it does |
+| ≥ = ≤ | At least, exactly, at most. Tap to switch. |
+| Empty star | Zero stars. With = it shows everything you haven't rated yet. |
+| Stars 1 to 5 | Tap one to filter. Tap it again to switch the filter off. |
+| X | Only the rejected ones. |
+| Trash | Opens the trash. |
+Stars, date and map area work together. All three star photos from last Saturday in Zadar: three taps.
+
+## The editor
+Link: https://luciacam.app/resources/editor/
+
+Tap a photo and you're in the editor. It's the menu you already know from the camera, with a few rows only a finished photo needs.
+- Swipe left and right for the next photo.
+- Swipe up and down for stars.
+- Pinch to zoom, double-tap to fill the screen.
+- Tap the photo for full screen. Turn the phone and it turns with you.
+
+### The bar on top
+| Button | What it does |
+| INFO | File name, date, place, format with the real megapixels, lens, crop, preset, EV and flash. Tap the file name to copy it. |
+| BEFORE / AFTER | Compares your edit with the photo as shot. Appears once you've changed something. |
+| SETTINGS | Save as preset, copy, paste and reset. |
+| EXPORT | Sends the print to your camera roll. |
+In the menu header: the histogram, undo and redo. Tap the histogram once for the graph, twice for clipping marks on the photo. Blue is pure black, red is blown highlights.
+
+### Rows only the editor has
+
+### Exposure (−3 to +3 EV, in thirds)
+Brighter or darker, after the fact. It works on the negative, so there's real room.
+
+### Aspect Ratio & Crop (Eight formats)
+Change the format or move the crop. On top: ROTATE IMAGE turns the picture, the second rotate button turns the frame from landscape to portrait. APPLY when you're done.
+
+### C0 RAW (In the preset list)
+Your photo without any look. Flat and milky, the way the film simulation receives it. A clean reference, nothing more.
+
+### Straighten (−15° to +15°)
+Drag the slider for the rough angle, use − and + for the last tenth of a degree. AUTO uses the angle your iPhone measured at the exact moment you pressed the shutter.
+
+### Passepartout (Color · Size 0 to 30 %)
+A clean border around the picture, in any color. It's added at export. Your photo stays as it is.
+
+### Delete Photo (At the very bottom)
+Below it, for photos with a location: a small map and SHOW NEARBY PHOTOS.
+
+### Copy a look to other photos
+- Copy: SETTINGS › Copy Settings on the photo you like.
+- Paste: On another photo: SETTINGS › Paste Settings. Or select many in the library and tap PASTE SETTINGS.
+- With or without crop: Lucia asks. Paste without Crop keeps every photo's own framing.
+Reset Settings offers two ways back: to the settings you shot with, or to no style at all.
+
+## Export and trash
+Link: https://luciacam.app/resources/export/
+
+Export is how a photo leaves Lucia. Full resolution, into your camera roll, in an album called Lucia.
+| Option | Choices | What it means |
+| Place in Camera Roll | NEWEST · CAPTURE DATE | On top of your camera roll, or sorted in where it was shot. |
+| Passepartout | OFF · ON · INSTAGRAM | ON uses your border. INSTAGRAM makes a full 9:16 canvas: the story is filled, the feed crop only cuts into the border. |
+| If already exported | KEEP BOTH · REPLACE | Only asks when the photo was exported before. |
+| Attach preset card | OFF · ON | Adds the recipe card, so others can import your look. |
+If the negative lives elsewhere, Lucia exports a smaller version from the print. Still good enough for social media.
+
+### Deleting
+Lucia asks where.
+- Delete here moves the photo to the trash on this iPhone.
+- Delete everywhere also moves it to the trash on your other devices and drives.
+The trash keeps photos for 30 days. Find it in the star filter row. PUT BACK restores, EMPTY TRASH deletes for good.
+
+## The map
+Link: https://luciacam.app/resources/map/
+
+Every photo, where you took it. Tap the map icon at the bottom right of the library.
+- Photos close to each other form a cluster with a number on it.
+- Tap a cluster and the map zooms in. A sheet slides up with the photos of that place, newest first.
+- Open one and you swipe through just those photos, not the whole library.
+- The location button centers the map on where you are right now.
+
+### Filter by location
+Tap FILTER BY LOCATION, place the circle over an area and APPLY. The library now shows only what you shot inside it. RESET FILTER brings everything back.
+The map respects your other filters. Set five stars first, then open the map: only your best, around the world.
+Only photos with a location show up. If the map stays empty, check that Lucia may use your location: Settings › Lucia › Location.
+
+## Good to know
+Link: https://luciacam.app/resources/good-to-know/
+
+- Lucia needs an iPhone 15 Pro or newer with iOS 18. Lucia RAW Studio needs a Mac with Apple silicon and macOS 15, or an iPad with iPadOS 18.
+- Your photos live in the Lucia library. Export the ones worth sharing to get them into Photos.
+- Clips stay in Lucia too. Export them to get them into Photos.
+- iCloud syncs ratings, edits, presets and albums. Never your photos.
+- Your iPhone syncs while Lucia is open on it. Keep it open and close to your Mac or iPad.
+- A negative only leaves your iPhone once a safe copy exists. Prints, stars and edits always stay.
+- Deleting the app deletes the library on that iPhone. Sync or back up first.
+
+### Gestures at a glance
+| Where | Gesture | Result |
+| Viewfinder | Tap | Focus there. |
+| EV wheel | Double-tap | Back to 0. |
+| Focal lengths | Tap the selected lens again | 18 becomes 14, 35 becomes 50. |
+| Menu | Double-tap a label | Reset that value. |
+| Preset or film | Touch and hold | Rename, share, delete. |
+| Editor | Swipe up or down | Stars. Past zero: rejected. |
+| Editor | Swipe left or right | Next photo. |
+| Editor | Tap the photo | Full screen. |
+| Library | Tap the top edge | Jump to the newest photo. |
+| Library | Drag across tiles | Select several. |
+| Video viewfinder | Swipe up or down | Histogram. |
+Happy shooting. Tanti saluti, Mario
